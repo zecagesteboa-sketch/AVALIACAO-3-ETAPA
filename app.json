@@ -1,25 +1,18 @@
 {
   "expo": {
-    "name": "AVALIACAO-3-ETAPA",
+    "name": "TaskFlow Pro",
     "slug": "AVALIACAO-3-ETAPA",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O TaskFlow Pro precisa acessar sua galeria para anexar imagens às tarefas.",
+          "cameraPermission": "O TaskFlow Pro precisa acessar sua câmera para fotografar comprovantes e anotações das tarefas."
+        }
+      ]
+    ]
   }
 }
